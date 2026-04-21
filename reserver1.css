@@ -1,0 +1,250 @@
+/* ===== BASE ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    background-color: #f5f7fa;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+}
+
+header img {
+    width: 130px;
+    height: auto;
+}
+
+header h2 {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(221, 88, 55);
+    margin: 2px 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: rgb(224, 104, 73);
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+nav i{
+    color: #f5f7fa;
+    font-size: 20px;
+}
+nav a {
+    color: orange;
+    text-decoration: none;
+    text-shadow: 2px 2px 8px black;
+}
+
+.left1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+}
+
+.right1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.divider {
+    border: 1px solid rgb(10, 57, 88);
+    height: 20px;
+}
+
+.espace-client {
+    font-size: 16px;
+}
+/* IMAGE */
+.image img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* MAIN */
+main{
+    position: absolute;
+    top: 180px;
+    left: 150px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    max-width: 80%;
+}
+
+main a{
+    color: orange;
+    text-decoration: none;
+}
+
+main .divide{
+    border: 1px solid white;
+    height: 15px;
+}
+
+main h2{
+    color: white;
+    margin-top: 20px;
+}
+
+/* FORM */
+.form-container{
+    background-color: #00a5b8;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 20px 20px 70px black;
+    margin: 120px auto;
+    width: 90%;
+    display: flex;
+}
+
+.form-container .first,
+.form-container .second{
+    display: flex;
+     justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+input, select, button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+    box-shadow: 20px 20px 70px black;
+}
+
+button{
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BUTTON FIX */
+.button{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.button button{
+    width: 120px;
+    border-radius: 30px;
+}
+
+.button button:hover{
+    box-shadow: -10px 10px 50px red;
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}
+
+
+
+
+/* ======================================================================== RESPONSIVE ============================================================ */
+
+
+
+
+
+
+
+
+
+@media(max-width:768px){
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+        text-align: center;
+        gap: 8px;
+    }
+
+    header img {
+        width: 90px;
+    }
+
+    /* NAV */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 20px;
+        gap: 10px;
+    }
+
+    .left1 {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .right1 {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .image img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+        
+    }
+    main{
+        position: absolute;
+        top: 37%;
+        left: 5%;
+        padding: 10px;
+    }
+    main h2{
+        color: black;
+        position: relative;
+        left: 5%;
+        right: 5%;
+    }
+
+    .form-container{
+        width: 95%;
+        margin: 20px auto;
+        position: absolute;
+        top: 90%;
+    }
+
+    .form-container .first,
+    .form-container .second{
+        flex-direction: column;
+    }
+
+    input, select, button{
+        width: 100%;
+    }
+}

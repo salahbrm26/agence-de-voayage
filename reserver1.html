@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="reserver1.css">
+    <title>Réserver un Hôtel</title>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="left">
+            <a href="index.html"><img src="./img/travel.jpg.jpg" alt="logo"></a>
+        </div>
+        <div class="right">
+            <h2>Infos & réservations</h2>
+            <h2>+213 0659467574</h2>
+            <h2>COMPANY@gmail.com</h2>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <div class="left1">
+            <a href="index.html"><i class="fas fa-home"></i></a>
+            <a href="vols.html">Vols</a>
+            <div class="divider"></div>
+            <a href="Hotels.html">Hotels</a>
+            <div class="divider"></div>
+            <a href="omra.html">Omra</a>
+        </div>
+        <div class="right1">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/salahbrm26/"><i class="fab fa-instagram"></i></a>
+            <a class="espace-client" href="#">Espace Client</a>
+        </div>
+    </nav>
+
+    <div class="image">
+        <img src="./img/algeria1.png" alt="">
+    </div>
+
+    <main>
+        <a href="index.html">Accueil</a>
+        <div class="divide"></div>
+        <a href="Hotels.html">Hotels</a>
+        <h2>
+            At Company, we redefine the meaning of comfort and elegance in every stay.
+            Our hand-picked hotels offer unmatched service, premium locations, and authentic local experiences.
+            Whether you're traveling for leisure or business, we ensure excellence at every step.
+            Choose Company — where every night is a memory, every stay is a story. 🌟🌟🌟🌟🌟
+        </h2>
+    </main>
+
+    <form action="reserver1.php" method="POST">
+        <div class="form-container">
+            <div class="first">
+                <input type="date" id="dateDebut" name="date_de_depart" required>
+                <input type="date" id="dateFin" name="date_de_retour" required>
+
+                <select id="pays" name="pays" required>
+                    <option value="algerie">Algérie</option>
+                    <option value="barcelone">Barcelone</option>
+                    <option value="france">France</option>
+                    <option value="dubai">Dubaï</option>
+                    <option value="egypte">Égypte</option>
+                </select>
+
+                <input type="number" id="nbChambres" name="nb_chambres" min="1" value="1" placeholder="Nombre de chambres" required>
+
+                <button type="button" onclick="calculerPrix()">Calculer le prix</button>
+            </div>
+
+            <div class="second">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <input type="text" name="prix" placeholder="Your Prices : DA" required>
+                <div class="button">
+                    <button type="submit">احجز الان</button>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <script>
+        function calculerPrix() {
+            const dateDebut = new Date(document.getElementById("dateDebut").value);
+            const dateFin = new Date(document.getElementById("dateFin").value);
+            const pays = document.getElementById("pays").value;
+            const nbChambres = parseInt(document.getElementById("nbChambres").value);
+
+            if (isNaN(dateDebut) || isNaN(dateFin) || isNaN(nbChambres) || dateFin <= dateDebut) {
+                alert("Veuillez entrer des données valides !");
+                return;
+            }
+
+            const difference = dateFin - dateDebut;
+            const nbNuits = difference / (1000 * 60 * 60 * 24);
+
+            const tarifs = {
+                algerie: 5000,
+                barcelone: 7000,
+                france: 4000,
+                dubai: 8000,
+                egypte: 6000
+            };
+
+            const prixNuit = tarifs[pays];
+            const total = prixNuit * nbNuits * nbChambres;
+
+            alert(`Pays : ${pays.toUpperCase()}\nNombre de nuits : ${nbNuits}\nChambres : ${nbChambres}\nPrix total : ${total.toLocaleString()} DA`);
+            document.querySelector('input[name="prix"]').value = total + " DA";
+        }
+    </script>
+</body>
+</html>
