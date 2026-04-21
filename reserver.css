@@ -1,0 +1,224 @@
+/* ===== BASE ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    background-color: #f5f7fa;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+}
+
+header img {
+    width: 130px;
+    height: auto;
+}
+
+header h2 {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(221, 88, 55);
+    margin: 2px 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: rgb(224, 104, 73);
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+nav i{
+    color: #f5f7fa;
+    font-size: 20px;
+}
+nav a {
+    color: orange;
+    text-decoration: none;
+    text-shadow: 2px 2px 8px black;
+}
+
+.left1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+}
+
+.right1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.divider {
+    border: 1px solid rgb(10, 57, 88);
+    height: 20px;
+}
+
+.espace-client {
+    font-size: 16px;
+}
+/* CONTENT */
+.content{
+    position: relative; /* مهم جدا */
+}
+.content img{
+    width:100%;
+    height: auto;
+    object-fit:cover;
+    opacity:0.8;
+}
+
+/* PLANE */
+.plane{
+    position: absolute;
+    top: 8%;
+    left: 20%;
+    right: 20%;
+    background-color: rgb(224, 104, 73);
+    width:150px;
+    margin:20px auto;
+    text-align:center;
+    padding:5px;
+    border-radius:20px;
+}
+.plane a{
+    font-size: 20px;
+}
+/* FORM */
+.form-box{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* يوسّط الفورم */
+    background-color: rgb(224, 104, 73);
+    width:800px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:20px;
+    max-width: 900px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    box-shadow:10px 10px 50px black;
+}
+.row{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.row input{
+    flex:1;
+    padding:10px;
+    border-radius:6px;
+    border:none;
+}
+
+/* BUTTON */
+.button{
+    text-align:center;
+}
+
+.button button{
+    background:orange;
+    padding:10px 30px;
+    border:none;
+    border-radius:20px;
+}
+
+
+
+
+
+
+
+/* ========================================================== Meadia queries =================================================== */
+
+
+
+
+
+
+/* 📱 RESPONSIVE */
+
+
+@media(max-width:768px){
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+        text-align: center;
+        gap: 8px;
+    }
+
+    header img {
+        width: 90px;
+    }
+
+    /* NAV */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 20px;
+        gap: 10px;
+    }
+
+    .left1 {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .right1 {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    /* ✅ الفورم فوق الصورة */
+    .form-box{
+        top: 200%; /* بدل 35% باش يجي وسط الصورة الصغيرة */
+        width: 90%;
+        padding: 15px;
+    }
+
+    /* inputs عمودية */
+    .row{
+        flex-direction: column;
+    }
+
+    /* الصورة */
+    .content img{
+        height: 300px;
+    }
+
+    /* تحسين مكان plane */
+    .plane{
+        top: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+}

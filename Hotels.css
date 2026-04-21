@@ -1,0 +1,323 @@
+/* ===== BASE ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    background-color: #f5f7fa;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+}
+
+header img {
+    width: 130px;
+    height: auto;
+}
+
+header h2 {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(221, 88, 55);
+    margin: 2px 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: rgb(224, 104, 73);
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+nav i{
+    color: #f5f7fa;
+    font-size: 20px;
+}
+nav a {
+    color: orange;
+    text-decoration: none;
+    text-shadow: 2px 2px 8px black;
+}
+
+.left1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+}
+
+.right1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.divider {
+    border: 1px solid rgb(10, 57, 88);
+    height: 20px;
+}
+
+.espace-client {
+    font-size: 16px;
+}
+
+/* ===== TOP SECTION ===== */
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+    background-color: #fff;
+}
+
+.h1 {
+    background-color: rgb(224, 104, 73);
+    padding: 15px 40px;
+    border-radius: 40px;
+    border: 1px solid black;
+    box-shadow: 10px 10px 40px rgba(0,0,0,0.3);
+}
+
+.h1 h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #000;
+}
+
+.button button {
+    background-color: orange;
+    padding: 10px 35px;
+    border: 1px solid orange;
+    font-size: 18px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 30px red;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.button button:hover {
+    box-shadow: 0 10px 40px red;
+    transform: scale(1.03);
+    transition: transform 0.3s ease;
+}
+
+/* ===== CARDS GRID ===== */
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 60px;
+    background-color: #f5f7fa;
+}
+
+.card-link {
+    text-decoration: none;
+}
+
+.hotel-card {
+    width: 280px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 10px 10px 40px rgba(0,0,0,0.3);
+    background-color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hotel-card:hover {
+    transform: scale(1.05);
+    box-shadow: 15px 15px 60px rgba(0,0,0,0.5);
+}
+
+.hotel-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.hotel-card-body {
+    padding: 15px;
+}
+
+.hotel-card-body h5 {
+    color: rgb(236, 109, 50);
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.hotel-card-body p {
+    font-size: 0.88rem;
+    color: #444;
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+.btn-offer {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    box-shadow: 3px 3px 15px rgba(0,0,0,0.2);
+}
+
+.btn-offer:hover {
+    background-color: #0b5ed7;
+}
+
+/* ===== OFFRES SECTION ===== */
+.offres {
+    background-color: #e8f4f8;
+    padding: 60px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.offre-item {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 5px 5px 20px rgba(0,0,0,0.1);
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.offre-header {
+    background-color: #00a5b8;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.offre-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.offre-body {
+    padding: 25px 30px;
+}
+
+.offre-body h2 {
+    color: #00a5b8;
+    margin-bottom: 15px;
+}
+
+.offre-body ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.offre-body li {
+    background-color: #f5f7fa;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    font-weight: normal;
+}
+
+
+
+
+/* ========================================================== Meadia queries =================================================== */
+
+
+
+
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+        text-align: center;
+        gap: 8px;
+    }
+
+    header img {
+        width: 90px;
+    }
+
+    /* NAV */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 20px;
+        gap: 10px;
+    }
+
+    .left1 {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .right1 {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    /* TOP SECTION */
+    .top-section {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .h1 {
+        padding: 12px 20px;
+    }
+
+    .h1 h1 {
+        font-size: 1rem;
+    }
+
+    /* CARDS */
+    .cards-grid {
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .hotel-card {
+        width: 90%;
+    }
+
+    /* OFFRES */
+    .offres {
+        padding: 30px 15px;
+    }
+
+    .offre-header h1 {
+        font-size: 1.1rem;
+    }
+
+    .offre-body {
+        padding: 15px;
+    }
+}

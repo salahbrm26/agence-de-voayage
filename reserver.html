@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Acheter un billet</title>
+    <link rel="stylesheet" href="reserver.css">
+    <link rel="icon" href="./img/billet.jpg">
+</head>
+<body>
+    
+      
+   <!-- HEADER -->
+    <header>
+        <div class="left">
+            <a href="index.html"><img src="./img/travel.jpg.jpg" alt="logo"></a>
+        </div>
+        <div class="right">
+            <h2>Infos & réservations</h2>
+            <h2>+213 0659467574</h2>
+            <h2>COMPANY@gmail.com</h2>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <div class="left1">
+            <a href="index.html"><i class="fas fa-home"></i></a>
+            <a href="vols.html">Vols</a>
+            <div class="divider"></div>
+            <a href="Hotels.html">Hotels</a>
+            <div class="divider"></div>
+            <a href="omra.html">Omra</a>
+        </div>
+        <div class="right1">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/salahbrm26/"><i class="fab fa-instagram"></i></a>
+            <a class="espace-client" href="#">Espace Client</a>
+        </div>
+    </nav>
+
+
+<div class="content">
+    <img src="./img/photo.png" alt="">
+
+    <div class="plane">
+    <i class="fa fa-plane"></i>
+    <a href="#">vols</a>
+    </div>
+
+       <form class="form-box" action="reserver.php" method="POST">
+
+        <div class="row">
+            <input type="text" name="type_vol" placeholder="Type De Vol"placeholder="Type De Vol" list="A">
+               <datalist id="A">
+                 <option value="Aller - reteur"></option>
+                 <option value="Aller Simple"></option>
+               </datalist>
+            <input type="text" name="nb_voyageurs" placeholder="Nombre De Voyageurs" list="B">
+                <datalist id="B">
+                     <option value="1"></option>
+                      <option value="2"></option>
+                       <option value="3"></option>
+                        <option value="4"></option>
+                         <option value="5"></option>
+                          <option value="6"></option>
+                           <option value="7"></option>
+                             <option value="8"></option>
+                              <option value="9"></option>
+                               <option value="10"></option>
+                </datalist>
+            <input type="text" name="type" placeholder="Type De voyage" list="C">
+              <datalist id="C">
+                   <option value="Economique"></option>
+                   <option value="Affaire"></option>
+                   <option value="Economique premieum"></option>
+                   <option value="premiere classe"></option>
+              </datalist>       
+        </div>
+
+
+
+        <div class="row">
+            <input type="text" name="depart" placeholder="✈️ Lieu De Départ" list="Depart">
+             <datalist id="Depart">
+                    <!-- الجزائر -->
+                     <option value="✈️  Houari Boumediene (ALG), Algeria, Algiers">
+                     <option value="✈️  Oran Es Senia Apt (ORN), Algeria, Oran">
+  
+                     <!-- فرنسا -->
+                     <option value="✈️  Orly (ORY), France, Paris">
+                     <option value="✈️  Charles de Gaulle (CDG), France, Paris">
+  
+                     <!-- تركيا -->
+                     <option value="✈️  Istanbul Airport (IST), Turkey, Istanbul">
+  
+                     <!-- الإمارات -->
+                     <option value="✈️  Dubai Intl (DXB), UAE, Dubai">
+  
+                     <!-- المملكة المتحدة -->
+                     <option value="✈️  Heathrow (LHR), UK, London">
+  
+                     <!-- الولايات المتحدة -->
+                     <option value="✈️  John F. Kennedy (JFK), USA, New York">
+  
+                     <!-- ألمانيا -->
+                     <option value="✈️  Frankfurt Airport (FRA), Germany, Frankfurt">
+  
+                     <!-- قطر -->
+                     <option value="✈️  Doha Hamad Intl (DOH), Qatar, Doha">
+  
+                     <!-- مصر -->
+                     <option value="✈️  Sharm El Sheikh Intl (SSH), Egypt, Sharm El Sheikh">
+  
+                     <!-- السعودية (مكة) -->
+                     <option value="✈️  King Abdulaziz Intl (JED), Saudi Arabia, Jeddah - for Mecca">
+                     
+                     <!-- إسبانيا (برشلونة) -->
+                     <option value="✈️  Barcelona El Prat Airport (BCN), Spain, Barcelona">
+         </datalist>
+
+
+
+
+
+            <input type="text" name="destination"  placeholder="🛬 Destination" list="Destination">
+
+             <datalist id="Destination">
+
+                    <!-- الجزائر -->
+                     <option value="🛬  Houari Boumediene (ALG), Algeria, Algiers">
+                     <option value="🛬  Oran Es Senia Apt (ORN), Algeria, Oran">
+  
+                     <!-- فرنسا -->
+                     <option value="🛬  Orly (ORY), France, Paris">
+                     <option value="🛬  Charles de Gaulle (CDG), France, Paris">
+  
+                     <!-- تركيا -->
+                     <option value="🛬  Istanbul Airport (IST), Turkey, Istanbul">
+  
+                     <!-- الإمارات -->
+                     <option value="🛬  Dubai Intl (DXB), UAE, Dubai">
+  
+                     <!-- المملكة المتحدة -->
+                     <option value="🛬  Heathrow (LHR), UK, London">
+  
+                     <!-- الولايات المتحدة -->
+                     <option value="🛬  John F. Kennedy (JFK), USA, New York">
+
+                     <!-- ألمانيا -->
+                     <option value="🛬  Frankfurt Airport (FRA), Germany, Frankfurt">
+  
+                     <!-- قطر -->
+                     <option value="🛬  Doha Hamad Intl (DOH), Qatar, Doha">
+  
+                     <!-- مصر -->
+                     <option value="🛬  Sharm El Sheikh Intl (SSH), Egypt, Sharm El Sheikh">
+  
+                     <!-- السعودية (مكة) -->
+                     <option value="🛬  King Abdulaziz Intl (JED), Saudi Arabia, Jeddah - for Mecca">
+  
+                     <!-- إسبانيا (برشلونة) -->
+                     <option value="🛬  Barcelona El Prat Airport (BCN), Spain, Barcelona">
+             </datalist>
+
+
+        </div>
+
+        <div class="row">
+            <input type="date" name="date_de_depart" placeholder="📅 Date de départ :">
+            <input type="date" name="date_de_retour" placeholder="📅 Date de retour :">
+        </div>
+
+        <div class="row">
+            <input type="text" name="name" placeholder="Votre prénom">
+            <input type="email" name="email" placeholder="Votre email">
+        </div>
+
+        <div class="button">
+            <button type="submit">احجز الان</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
+        
+  
+            
+
+  
+
+             
+      
+
+       
+
+
+
+
+            
+          
+
+
+    
+
+
+
